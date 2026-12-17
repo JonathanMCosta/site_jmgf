@@ -1,0 +1,5 @@
+# Renomeie para CNAME (sem extensão) ao usar domínio próprio, ex.:
+# www.jmgf.com.br
+#
+# Inclua o arquivo CNAME no passo de publicação do workflow (pages.yml),
+# na lista de arquivos copiados para _publish.
