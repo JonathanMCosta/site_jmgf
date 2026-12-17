@@ -68,6 +68,7 @@
           <a href="#empresa" data-nav-link>Empresa</a>
           <a href="#saude" data-nav-link>Saúde</a>
           <a href="#solucoes" data-nav-link>Soluções</a>
+          <a href="#sanavita" data-nav-link>Sanavita</a>
           <a href="#servicos" data-nav-link>Serviços</a>
           <a href="#contato" data-nav-link>Contato</a>
           <a class="btn btn--primary nav__cta" href="#contato">Falar com a JMGF</a>
@@ -309,7 +310,7 @@
             </p>
           </header>
 
-          <article class="product">
+          <article class="product" id="sanavita">
             <header class="product__header">
               <div>
                 <span class="pill pill--health">Solução em saúde · SaaS</span>
@@ -321,11 +322,11 @@
             <div class="product__grid">
               <div class="product__copy">
                 <p>
-                  O Sanavita integra agenda, pacientes, corpo clínico, planos de saúde,
-                  financeiro, relatórios e portal do paciente em uma única plataforma —
-                  pensada para recepção, médicos e gestão em ambiente multiunidade.
-                  É uma das respostas da JMGF ao desafio de organizar a gestão clínica
-                  de ponta a ponta.
+                  O <strong>Sanavita</strong> é um SaaS de gestão clínica desenvolvido e
+                  comercializado pela <strong>JMGF</strong>: agenda, prontuário, financeiro e
+                  indicadores em um só lugar. A arquitetura <strong>multi-clínica</strong> permite
+                  operar várias unidades com cadastros, permissões e relatórios centralizados —
+                  sem planilhas paralelas nem sistemas desconectados.
                 </p>
                 <div class="feature-grid">
                   <div><strong>Operação clínica</strong><span>Agenda, atendimento e prontuário</span></div>
@@ -344,6 +345,165 @@
                 </p>
                 <a class="btn btn--outline btn--block" href="#contato">Solicitar apresentação</a>
               </aside>
+            </div>
+
+            <div class="product__modules">
+              <section
+                class="product__module product__module--full"
+                id="sanavita-bi"
+                aria-labelledby="sanavita-bi-titulo"
+              >
+                <h4 id="sanavita-bi-titulo">Business Intelligence (BI) para gestão</h4>
+                <div class="sanavita-feature">
+                  <figure class="sanavita-feature__media">
+                    <img
+                      src="assets/sanavita/bi-dashboard.png"
+                      width="1280"
+                      height="720"
+                      alt="Painel de Business Intelligence do Sanavita com indicadores e gráficos de gestão clínica"
+                      loading="lazy"
+                    />
+                    <figcaption>Dashboards com indicadores operacionais e financeiros para a direção.</figcaption>
+                  </figure>
+                  <div class="sanavita-feature__body">
+                    <p>
+                      O BI do Sanavita traduz o dia a dia da clínica em <strong>indicadores
+                      confiáveis</strong>: ocupação de agenda, produtividade por profissional,
+                      faturamento, convênios e evolução por unidade. Gestores e sócios acompanham
+                      tendências em tempo quase real e comparam períodos sem exportar dados para
+                      planilhas.
+                    </p>
+                    <ul class="checklist checklist--compact">
+                      <li>Painéis visuais prontos para reuniões de gestão</li>
+                      <li>Visão consolidada em redes com mais de uma clínica</li>
+                      <li>Financeiro e operação no mesmo contexto de decisão</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+
+              <section class="product__module" aria-labelledby="sanavita-sistema-titulo">
+                <h4 id="sanavita-sistema-titulo">Sistema Sanavita (gestão clínica)</h4>
+                <p>
+                  O sistema web usado pela equipe da clínica reúne <strong>agenda
+                  multi-profissional</strong>, cadastro de pacientes, agendamento de consultas,
+                  detalhamento de atendimentos e controle de acesso por perfil. A recepção
+                  enxerga a fila do dia; o corpo clínico trabalha com prontuário e histórico
+                  integrados à operação.
+                </p>
+                <p>
+                  Na administração, <strong>financeiro</strong>, convênios e repasses conversam
+                  com os atendimentos registrados. Em grupos com várias unidades, o cadastro de
+                  clínicas e usuários mantém cada equipe no escopo certo, com governança JMGF.
+                </p>
+                <ul class="checklist checklist--compact">
+                  <li>Agenda, consultas e fluxo de atendimento</li>
+                  <li>Cadastro completo do paciente e jornada assistencial</li>
+                  <li>Perfis de acesso e operação multi-clínica</li>
+                  <li>Relatórios e BI integrados à rotina (veja acima)</li>
+                </ul>
+                <div class="sanavita-gallery" aria-label="Telas do sistema Sanavita">
+                  <figure>
+                    <img
+                      src="assets/sanavita/agenda.png"
+                      width="800"
+                      height="450"
+                      alt="Tela de agenda do Sanavita com horários e profissionais"
+                      loading="lazy"
+                    />
+                    <figcaption>Agenda da clínica</figcaption>
+                  </figure>
+                  <figure>
+                    <img
+                      src="assets/sanavita/agendar-consulta.png"
+                      width="800"
+                      height="450"
+                      alt="Formulário de agendamento de consulta no Sanavita"
+                      loading="lazy"
+                    />
+                    <figcaption>Agendar consulta</figcaption>
+                  </figure>
+                  <figure>
+                    <img
+                      src="assets/sanavita/clinicas.png"
+                      width="800"
+                      height="450"
+                      alt="Listagem de clínicas no modo multi-unidade do Sanavita"
+                      loading="lazy"
+                    />
+                    <figcaption>Multi-clínica</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="product__module" id="portal-paciente" aria-labelledby="sanavita-portal-titulo">
+                <h4 id="sanavita-portal-titulo">Portal do paciente</h4>
+                <p>
+                  O <strong>portal do paciente</strong> é o canal digital em self-service: login
+                  seguro, visão das próximas consultas e histórico, e agendamento quando a
+                  clínica libera — reduzindo ligações e idas ao balcão só para informação
+                  básica.
+                </p>
+                <p>
+                  A experiência é pensada para o celular e para o computador: o paciente entende
+                  rapidamente o que está marcado e o que pode solicitar, alinhado às regras de
+                  cada unidade Sanavita.
+                </p>
+                <ul class="checklist checklist--compact">
+                  <li>Acesso online com autenticação do paciente</li>
+                  <li>Consultas futuras e passadas em um só lugar</li>
+                  <li>Agendamento self-service, quando habilitado</li>
+                  <li>Menos carga na recepção e comunicação previsível</li>
+                </ul>
+                <div class="sanavita-gallery" aria-label="Telas do portal do paciente Sanavita">
+                  <figure>
+                    <img
+                      src="assets/sanavita/portal-inicio.png"
+                      width="800"
+                      height="450"
+                      alt="Tela inicial do portal do paciente Sanavita após o login"
+                      loading="lazy"
+                    />
+                    <figcaption>Início do portal</figcaption>
+                  </figure>
+                  <figure>
+                    <img
+                      src="assets/sanavita/portal-consultas.png"
+                      width="800"
+                      height="450"
+                      alt="Lista de consultas do paciente no portal Sanavita"
+                      loading="lazy"
+                    />
+                    <figcaption>Minhas consultas</figcaption>
+                  </figure>
+                  <figure>
+                    <img
+                      src="assets/sanavita/portal-agendar.png"
+                      width="800"
+                      height="450"
+                      alt="Tela de agendamento de consulta no portal do paciente"
+                      loading="lazy"
+                    />
+                    <figcaption>Agendar pelo portal</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <p class="product__platform-note product__module--full">
+                <span class="product__platform-note__text">
+                  <strong>Painel da plataforma JMGF</strong> — ambiente administrativo da
+                  operação cloud (acesso restrito à equipe JMGF e parceiros), separado do
+                  sistema do dia a dia da clínica.
+                </span>
+                <img
+                  class="product__platform-note__thumb"
+                  src="assets/sanavita/painel-login.png"
+                  width="320"
+                  height="200"
+                  alt="Tela de login do painel administrativo da plataforma Sanavita"
+                  loading="lazy"
+                />
+              </p>
             </div>
           </article>
 
@@ -456,6 +616,7 @@
             <a href="#empresa">Empresa</a>
             <a href="#saude">Saúde</a>
             <a href="#solucoes">Soluções</a>
+            <a href="#sanavita">Sanavita</a>
             <a href="#servicos">Serviços</a>
             <a href="#contato">Contato</a>
           </nav>
@@ -463,7 +624,9 @@
         <div class="footer__col">
           <p class="footer__title">Soluções em saúde</p>
           <nav class="footer__nav">
-            <!-- <a href="https://sanavita.com.br" data-sanavita-link target="_blank" rel="noopener noreferrer">Sanavita</a> -->
+            <a href="#sanavita">Sanavita — sistema</a>
+            <a href="#portal-paciente">Portal do paciente</a>
+            <!-- <a href="https://sanavita.com.br" data-sanavita-link target="_blank" rel="noopener noreferrer">Site oficial</a> -->
           </nav>
         </div>
       </div>

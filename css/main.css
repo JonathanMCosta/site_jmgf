@@ -209,6 +209,9 @@ ul {
 .nav a {
   font-size: 0.92rem;
   font-weight: 500;
+}
+
+.nav a:not(.btn) {
   color: var(--ink);
 }
 
@@ -296,7 +299,8 @@ ul {
   border-color: var(--accent);
 }
 
-.btn--primary:hover {
+.btn--primary:hover,
+.btn--primary:focus-visible {
   background: var(--accent-hover);
   border-color: var(--accent-hover);
   color: #fff;
@@ -878,6 +882,123 @@ ul {
   margin-top: 0.5rem;
 }
 
+.product__modules {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  padding: 1.5rem 1.75rem 1.75rem;
+  border-top: 1px solid var(--paper-border);
+  background: var(--paper-muted);
+}
+
+.product__module {
+  background: #fff;
+  border: 1px solid var(--paper-border);
+  border-radius: 12px;
+  padding: 1.25rem 1.35rem;
+}
+
+.product__module h4 {
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+  color: var(--navy);
+}
+
+.product__module p {
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.product__module p:last-of-type {
+  margin-bottom: 0.5rem;
+}
+
+.checklist--compact {
+  margin-top: 0.85rem;
+}
+
+.checklist--compact li {
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
+.product__module--full {
+  grid-column: 1 / -1;
+}
+
+.sanavita-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.35rem;
+  align-items: start;
+}
+
+.sanavita-feature__media,
+.sanavita-gallery figure {
+  margin: 0;
+}
+
+.sanavita-feature img,
+.sanavita-gallery img,
+.product__platform-note__thumb {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--paper-border);
+  background: var(--paper-muted);
+}
+
+.sanavita-feature figcaption,
+.sanavita-gallery figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
+}
+
+.sanavita-feature__body p {
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.sanavita-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.product__platform-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+  margin: 0;
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--paper-border);
+  border-radius: 12px;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.product__platform-note__text {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.product__platform-note__thumb {
+  flex: 0 1 10rem;
+  max-width: 10rem;
+}
+
 /* Contact */
 .contact__grid {
   display: grid;
@@ -1098,6 +1219,8 @@ ul {
   .hero__grid,
   .layout-split,
   .product__grid,
+  .product__modules,
+  .sanavita-feature,
   .contact__grid,
   .footer__grid,
   .health__grid {
